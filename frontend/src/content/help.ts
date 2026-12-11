@@ -14,7 +14,7 @@ Need help with GrabMySeats? Find answers below, or contact us.
 
 ## Contact us
 - Email: support@grabmyseats.com
-- Brilliant Eight, Gachibowli, Hyderabad, India
+- Aythwyn, Gachibowli, Hyderabad, India
 - We aim to reply within 2 business days.
 - When you write, please include the email address or phone number on your account and, if it's about a listing, the event name and date. Never send us your sign-in code.
 

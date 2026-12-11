@@ -126,8 +126,8 @@ Sources (read 2026-11-03):
 ### Phase 0 - Accounts (start now; enrollment can take days)
 1. **Y** Enrol in the **Apple Developer Program** ($99/year).
    - As an individual, the seller name is your legal name.
-   - As an organization (Brilliant Eight), you need a D-U-N-S number, and the seller name is
-     "Brilliant Eight", matching the privacy policy.
+   - As an organization (Aythwyn), you need a D-U-N-S number, and the seller name is
+     "Aythwyn", matching the privacy policy.
    - **Recommended:** organization, for consistency with the policy and Play.
 2. **Y** In **Certificates, Identifiers & Profiles**:
    1. Register the App ID `com.grabmyseats.app`, with the **Push Notifications** capability.
