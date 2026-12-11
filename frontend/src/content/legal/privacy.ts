@@ -18,15 +18,15 @@
 //  This text is shown as-is: links and HTML are not interpreted.
 // =============================================================================
 
-export const PRIVACY_LAST_UPDATED = "3 November 2026";
+export const PRIVACY_LAST_UPDATED = "11 December 2026";
 
 // ▼▼▼ Paste between the two backticks below ▼▼▼
 export const PRIVACY_TEXT = `
 # Privacy Policy
 
-Last updated: 3 November 2026
+Last updated: 11 December 2026
 
-This policy explains what personal information GrabMySeats (grabmyseats.com and the GrabMySeats app) collects, how we use it, and the choices you have. GrabMySeats is operated by Brilliant Eight, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032, India. We handle personal data in line with applicable Indian law, including the Digital Personal Data Protection Act, 2023.
+This policy explains what personal information GrabMySeats (grabmyseats.com and the GrabMySeats app) collects, how we use it, and the choices you have. GrabMySeats is operated by Aythwyn, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032. We handle personal data in line with applicable Indian law, including the Digital Personal Data Protection Act, 2023.
 
 ## 1. Information we collect
 - Account details: your email address and/or phone number, and your name.
@@ -96,7 +96,7 @@ We may also disclose information if the law requires it, to respond to legal req
 - We may update this policy. When we do, we will change the date above, and for important changes we will tell you in the app.
 
 ## 12. Contact
-- Brilliant Eight, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032
+- Aythwyn, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032
 - support@grabmyseats.com
 `;
 // ▲▲▲ Paste between the two backticks above ▲▲▲

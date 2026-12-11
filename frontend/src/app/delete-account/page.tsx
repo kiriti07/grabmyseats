@@ -27,7 +27,7 @@ export default function DeleteAccountInfoPage() {
 
       <article className="mt-6 w-full max-w-2xl break-words text-sm leading-relaxed text-foreground">
         <h1 className="font-display text-3xl tracking-wide text-gold">Delete your account</h1>
-        <p className="mt-1 text-muted">GrabMySeats, by Brilliant Eight</p>
+        <p className="mt-1 text-muted">GrabMySeats, by Aythwyn</p>
 
         <h2 className="mt-8 font-display text-xl tracking-wide">In the app or on the website</h2>
         <ol className="mt-3 list-decimal space-y-1 pl-5">

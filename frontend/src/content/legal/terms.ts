@@ -18,15 +18,15 @@
 //  This text is shown as-is: links and HTML are not interpreted.
 // =============================================================================
 
-export const TERMS_LAST_UPDATED = "3 November 2026";
+export const TERMS_LAST_UPDATED = "11 December 2026";
 
 // ▼▼▼ Paste between the two backticks below ▼▼▼
 export const TERMS_TEXT = `
 # Terms and Conditions
 
-Last updated: 3 November 2026
+Last updated: 11 December 2026
 
-These Terms govern your use of GrabMySeats (the website grabmyseats.com and the GrabMySeats mobile app), operated by Brilliant Eight, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032, India ("we", "us"). By creating an account or using GrabMySeats you agree to these Terms. If you do not agree, please do not use the service.
+These Terms govern your use of GrabMySeats (the website grabmyseats.com and the GrabMySeats mobile app), operated by Aythwyn, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032 ("we", "us"). By creating an account or using GrabMySeats you agree to these Terms. If you do not agree, please do not use the service.
 
 ## 1. What GrabMySeats is
 - GrabMySeats is a free marketplace where people who cannot use tickets for movies, events or sports can list them, and nearby people can find them and contact the seller.
@@ -86,6 +86,6 @@ These Terms govern your use of GrabMySeats (the website grabmyseats.com and the 
 
 ## 12. Contact
 - Questions or complaints: support@grabmyseats.com
-- Brilliant Eight, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032
+- Aythwyn, 402 Burugupalli Residency, Gachibowli, Hyderabad, Telangana, India 500032
 `;
 // ▲▲▲ Paste between the two backticks above ▲▲▲
